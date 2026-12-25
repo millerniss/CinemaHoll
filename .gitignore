@@ -1,0 +1,14 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+
+# Build outputs
+bin/
+obj/
+
+# IDE / temporary files
+*.log
+*.tmp
+Thumbs.db
